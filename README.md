@@ -13,8 +13,8 @@ This project is referenced from:
 Parts of the setup instructions are adapted from the official Apache Airflow Docker Compose documentation.
 
 In this Dockerized project, the DAG file contains 6 tasks.
-In the DAG file named `get_tweetss.py` . After the `start_task in`, the `get_tweets` task calls an API and stores the output into 10 JSON files. then, in the task `put_to_elastic` the data is sent to Elasticsearch. in the `delete_json_files_task`  task ,all generated JSON files are deleted.
-If all previous tasks finish successfully, the `success_message`will be printed to the console (visible in Airflow logs), and finally the flow ends with `start_task`. 
+In the DAG file named `get_tweetss.py`, After the `start_task` task, the `get_tweets` task calls an API and stores the output into 10 JSON files. then, in the task `put_to_elastic` the data is sent to Elasticsearch. in the `delete_json_files_task`  task ,all generated JSON files are deleted.
+If all previous tasks finish successfully, the `success_message` will be printed to the console (visible in Airflow logs), and finally the flow ends with `start_task`. 
 ___
 ## Steps to Connect Airflow to Elasticsearch
 Follow these simple steps to get everything running.
@@ -54,12 +54,14 @@ After initialization is complete, you should see output related to files, folder
 ```bash
 airflow-init-1 exited with code 0
 ```
+
 ### 4. Running Airflow
+
 Now you can start all services:
 ```bash
 docker compose up -d
 ```
-Now you can check the condition of the containers and make sure that no containers are in an unhealthy condition.
+You can check the condition of the containers and make sure that no containers are in an `unhealthy` condition.
 
 ### 5. Configure Elasticsearch Connection in Airflow
 
@@ -89,7 +91,7 @@ Now you can check the condition of the containers and make sure that no containe
 1.  Open **[http://localhost:5601](http://localhost:5601)** in your browser.
 2.  Click the **(☰)** menu in the top-left corner.
 3.  Under the **Management** section, select **Dev Tools**.
-4.  In the console section write this fetch query to see all your inserted data from the API 
+4.  In the console section write this fetch query to see all the inserted data from the API .
 
 ```elasticsearch
  GET /sahamyab22/_search
