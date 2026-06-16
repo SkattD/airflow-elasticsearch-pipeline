@@ -78,7 +78,7 @@ You can check the condition of the containers and make sure that no containers a
 
 5.  Click **Save**.
 
-### 4. Run the Pipeline
+### 6. Run the Pipeline
 
 1.  On the Airflow home page, find the DAG named `Get-Tweetss`.
 2.  Toggle the **Pause/Unpause** switch to **Unpause** (Blue).
@@ -86,7 +86,7 @@ You can check the condition of the containers and make sure that no containers a
 4.  Click on the DAG name -> **Graph** tab to watch the progress.
 5.  All tasks should turn **Dark Green** (Success).
 
-### 6. Verify in Elasticsearch :
+### 7. Verify in Elasticsearch :
 
 1.  Open **[http://localhost:5601](http://localhost:5601)** in your browser.
 2.  Click the **(☰)** menu in the top-left corner.
