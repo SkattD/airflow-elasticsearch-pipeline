@@ -7,7 +7,7 @@
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Python](https://img.shields.io/badge/Python%203.10-3776AB?style=flat-square&logo=python&logoColor=white)
 
-This project demonstrates how to ingest data from a public API into Elasticsearch using Apache Airflow in Docker..
+This project demonstrates how to ingest data from a public API into Elasticsearch using Apache Airflow in Docker.
 This project is referenced from: 
 [Running Airflow in Docker](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html)
 Parts of the setup instructions are adapted from the official Apache Airflow Docker Compose documentation.
@@ -40,7 +40,7 @@ AIRFLOW_UID=50000
 
 ### 2. Pull Images
 
-- In the directory containing **docker-compose.yaml** open your terminal and run the following command to pull all required images :
+In the directory containing **docker-compose.yaml** open your terminal and run the following command to pull all required images :
 ```bash
 docker compose pull
 ```
